@@ -1,16 +1,13 @@
-## Hi there 👋
+There are two things I care about. 
 
-<!--
-**riyaneel/riyaneel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The first is understanding a system completely, from the underlying mathematics or physics down to the instruction that implements it.
+The second is that the implementation reflects that understanding without compromise.
 
-Here are some ideas to get you started:
+Everything else is a consequence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Contact: riyane.dev@gmail.com
+
+---
+
+![Riyane's GitHub Stats](https://github-readme-stats-riyaneel.vercel.app/api?username=riyaneel&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage&show_icons=true&theme=dark&exclude_repo=github-readme-stats)
+![Top Languages](https://github-readme-stats-riyaneel.vercel.app/api/top-langs/?username=riyaneel&langs_count=12&theme=dark&hide=asm)
