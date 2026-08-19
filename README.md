@@ -5,7 +5,7 @@ The second is that the implementation reflects that understanding without compro
 
 Everything else is a consequence.
 
-Contact: riyane.dev@gmail.com
+Contact: riyaneel@wedjar.com
 
 ---
 
